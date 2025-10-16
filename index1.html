@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Warkop slebeww</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f2e9e4;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            background-color: #6f4e37;
+            color: white;
+            padding: 20px 0;
+            width: 100%;
+            text-align: center;
+            font-size: 2rem;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        main {
+            max-width: 600px;
+            width: 90%;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #6f4e37;
+            margin-bottom: 15px;
+        }
+        ul.menu {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul.menu li {
+            padding: 12px 0;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+        }
+        ul.menu li:last-child {
+            border-bottom: none;
+        }
+        button.order-btn {
+            background-color: #6f4e37;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+        }
+        button.order-btn:hover {
+            background-color: #533724;
+        }
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            color: #6f4e37;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header>Warkop slebeww</header>
+     
+    <main>
+        <h2>Menu Kopi</h2>
+        <ul class="menu">
+            <li>
+                <span>Espresso</span>
+                <span>Rp10.000</span>
+                <button class="order-btn" onclick="pesan('Espresso')">Pesan</button>
+            </li>
+            <li>
+                <span>Latte</span>
+                <span>Rp15.000</span>
+                <button class="order-btn" onclick="pesan('Latte')">Pesan</button>
+            </li>
+            <li>
+                <span>Cappuccino</span>
+                <span>Rp18.000</span>
+                <button class="order-btn" onclick="pesan('Cappuccino')">Pesan</button>
+            </li>
+            <li>
+                <span>Americano</span>
+                <span>Rp12.000</span>
+                <button class="order-btn" onclick="pesan('Americano')">Pesan</button>
+            </li>
+        </ul>
+    </main>
+     <section style="margin-top: 30px;">
+        <h2>Hubunggi</h2>
+        <p>Alamat: Jl. Merdeka No.123, Kota palembang, Indonesia</p>
+        <p>WhatsApp: 
+            <a href="https://wa.me/083890153200" target="_blank" style="color: #25D366; font-weight: bold; text-decoration: none;">
+                083890153200
+    </section>
+
+    <footer>Terima kasih sudah mampir ke Warkop slebeww ☕</footer>
+
+    <script>
+        function pesan(menu) {
+            alert(`Terima kasih, pesanan ${menu} Anda sudah diterima!`);
+        }
+    </script>
+</body>
+</html>
